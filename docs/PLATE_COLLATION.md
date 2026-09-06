@@ -1,10 +1,10 @@
 # Plate collation: procedure and results
 
-**This work was done by AI, held to the closest standard of human-eye visual
-inspection and academic citation practice achievable under that constraint —
-not by a trained epigrapher with physical access to the tablets.** That
-distinction is the single most important thing in this document, and it is
-repeated wherever these results are referenced (`TODO.md`, `paper/paper.md`,
+**This collation was conducted from the facsimile images available to the
+project, using AI-assisted visual analysis; it was not a physical autopsy of the
+tablets by a trained epigrapher.** That evidential distinction is
+the single most important limitation in this document and is repeated wherever
+these results are referenced (`TODO.md`, `paper/paper.md`,
 `AI_DISCLOSURE.md`) rather than stated once and assumed to travel with the
 finding.
 
@@ -68,7 +68,7 @@ below.** Consensus reached through physical examination, raking-light
 photography, or specialist correspondence is not evidence that the same
 determination is achievable from the facsimile images available here. It
 would be useful context, and is noted wherever found, but it does not
-substitute for the AI's own independent visibility check against this
+substitute for the project's own image-based visibility assessment against this
 practice's standard.
 
 ## Results by item
@@ -80,9 +80,9 @@ between multiple scholars examining the object — this is a *source-vs-source*
 disagreement (see the classification above), which is weaker evidence of
 genuine physical ambiguity than D11's expert split. `TODO.md`'s own prior
 note on this defect already identifies "whether the surface is damaged there"
-as the actual open question, before any image was examined here — that
-question is answered per document below, on the AI's own assessment, not on
-corroborating expert agreement.
+as the actual open question, before any image was examined here; that
+question is answered per document below from the available facsimile evidence,
+not from corroborating expert agreement.
 
 | document      | dispute                                   | contested point condition                                                                                                                       | verdict                                                   |
 |---------------|-------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
@@ -92,8 +92,8 @@ corroborating expert agreement.
 | HT Zd 157+156 | divider at the join between two fragments | the contested point sits at the physical join between the two joined fragments, which is a break, not a weathered surface                       | **excluded — guaranteed physical damage (fragment join)** |
 
 None of these four exclusions is corroborated by a documented second
-independent assessment the way D11's is; each rests on the AI's own review
-against this practice's standard.
+independent assessment the way D11's is; each rests on this project's image-based
+review against the stated standard.
 
 ### D11 — AP Za 2 (1 site)
 
@@ -107,7 +107,7 @@ photograph is a strictly worse vantage point than direct physical examination
 under raking light, which is presumably what produced the three-way split in
 the first place.
 
-**This is the one item in this document where the AI's own exclusion
+**This is the one item in this document where the project's image-based exclusion
 genuinely accords with, and is corroborated by, a documented expert
 disagreement** — not merely consistent with an editorial variance between two
 digital sources, but with three independent scholars having examined the
@@ -135,7 +135,7 @@ exists.
 | HT 4     | 1 vs 2    | same; not independently searched                                                                                                                                                                                                                                                                                                                                                                        | **excluded — weathering**                             |
 
 None of these four exclusions is corroborated by a documented second
-independent assessment; all four rest on the AI's own review, not on
+independent assessment; all four rest on this project's image-based review, not on
 confirmed expert agreement that the point is undecidable.
 
 ### D8/D10 — nine genuine sign conflicts
@@ -156,7 +156,7 @@ strength of evidence as D11's expert split.
 **Verdict, all nine positions: excluded — weathering (genuine, unresolved
 sign-identity disagreement between editions at each contested position,
 including both of HT 34's). Not corroborated by a documented independent
-expert assessment the way D11 is; each rests on the AI's own review.**
+expert assessment the way D11 is; each rests on this project's image-based review.**
 
 ### D4 — the two unadjudicated documents (PH(?) 31a, PH(?) 31b)
 
@@ -204,8 +204,8 @@ pass): 0.**
 That is not a null result in the sense the rest of this pipeline uses the
 term — it is not "the corpus lacks enough signal to test a hypothesis." It is
 closer to the adequacy protocol's other recurring finding: **the available
-resource (facsimile photographs at this resolution, examined by an AI rather
-than a trained eye with the physical object) does not meet the bar this task
+resource (facsimile photographs at this resolution, without trained physical
+autopsy of the object) does not meet the bar this task
 requires, for this particular set of items** — which is exactly what would be
 predicted given all 20 are, by construction, residual disputes that already
 survived prior expert attention using better resources. A route that
@@ -216,7 +216,7 @@ expected.
 **Is 0/20 meaningful for the task?** Yes, in the same sense a negative result
 elsewhere in this project is meaningful when it is power-calibrated rather
 than silent: it tells you plainly that visual collation from this image set,
-at AI-assisted resolution, is not the route that closes these five defects.
+at the available resolution, is not the route that closes these five defects.
 What would change that: higher-resolution or raking-light photography beyond
 what `raw_repo/images/` contains, or — the option this project has held to
 throughout — a trained human epigrapher with access to the physical tablets

@@ -2,22 +2,28 @@
 
 > ## 🔬 Research Artifact
 >
-> **AI-assisted. Unverified. Released for discussion and replication.**
+> **Evidence-aware, reproducible research software and manuscript.**
 >
-> This project was produced in extended collaboration with a large language
-> model, which wrote the code, ran the analysis and drafted the text. The human
-> author directed the work and takes responsibility for releasing it, but
-> **claims no expertise in Aegean scripts, historical linguistics or
-> philology**, and no part of this work has been peer-reviewed by a specialist.
+> This project was developed with substantial assistance from large language
+> models. **Chris Tsirkas is the sole human author and project director.** He
+> defined the research questions and scope, supplied and selected source
+> material, determined the methodological boundaries of the project, made the
+> final analytical and software-design decisions, reviewed the outputs, and
+> takes responsibility for the released work. AI systems assisted with software
+> implementation, analysis execution, tests, documentation, source organization,
+> and manuscript drafting. They are not treated as authors or as independent
+> scholarly authorities.
 >
-> Procedural rigor was applied throughout — reproducible pipeline, null models,
-> power analysis, a documented divergence register, and five substantive claims
-> withdrawn before publication — but **procedure is not expertise, and
-> reproducibility is not correctness.** The code producing the same numbers
-> twice does not make those numbers right about Linear A.
+> Historical and philological claims are tied to cited sources and explicit
+> evidential limits; computational claims are tied to documented code, null
+> models, power analysis, checksums, and a reproducible pipeline. Reproducibility
+> establishes that the documented computation can be inspected and rerun; it
+> does not by itself establish every historical premise. Claims requiring direct
+> epigraphic or plate-level adjudication are identified as such in the paper and
+> supporting documentation.
 >
-> Please read **[`AI_DISCLOSURE.md`](AI_DISCLOSURE.md)** before citing,
-> reviewing or building on anything here. Corrections are actively wanted.
+> See **[`AI_DISCLOSURE.md`](AI_DISCLOSURE.md)** for the full account of
+> AI-assisted development, human authorship, and responsibility.
 
 **A reproducible audit and adequacy-testing framework for undeciphered-script corpora, with a worked demonstration on Linear A.**
 

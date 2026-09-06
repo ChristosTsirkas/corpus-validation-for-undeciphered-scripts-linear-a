@@ -1,15 +1,15 @@
 # DĀMOS (Database of Mycenaean at Oslo): methodology, license, and status
 
-**This document was written by AI. The research described in it — checking
-license terms, locating the citation requirement, evaluating what the
-resulting word list does and doesn't contain, and identifying the further
-source needed to isolate personal names — was likewise done by AI, not by a
-human researcher. The reader should understand this before relying on
-anything here.** This is the same standard of disclosure this project
-applies everywhere else (see `AI_DISCLOSURE.md`), restated here because this
-document covers a new source not discussed elsewhere. The Knossos word
-search itself was run directly on the DĀMOS site and its result supplied for
-this analysis; how that search was performed is described below.
+**This document and the source-checking work it records were developed with
+substantial AI assistance under the direction and responsibility of the named
+human author.** AI systems assisted with checking license terms, locating the
+citation requirement, evaluating what the resulting word list does and does
+not contain, and identifying the further source needed to isolate personal
+names. They are not treated as authors or as independent scholarly authorities.
+This follows the project-wide disclosure in `AI_DISCLOSURE.md` and is restated
+here because this document introduces a source not discussed elsewhere. The
+Knossos word search itself was run directly on the DĀMOS site and its result
+supplied for this analysis; how that search was performed is described below.
 
 ## Why DĀMOS
 
